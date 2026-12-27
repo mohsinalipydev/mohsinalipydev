@@ -1,15 +1,15 @@
 <div align="center">
 
-<img src="./assets/hero.svg" width="100%" alt="Mohsin Ali — Python, AI/ML, Data"/>
+<img src="./assets/hero.svg?v=3" width="100%" alt="Mohsin Ali — Python, AI/ML, Data"/>
 
 <table>
 <tr>
-<td width="66%"><img src="./assets/about.svg" width="100%" alt="Building intelligent solutions that matter"/></td>
-<td width="34%"><img src="./assets/side.svg" width="100%" alt="Always learning, craft matters"/></td>
+<td width="66%"><img src="./assets/about.svg?v=3" width="100%" alt="Building intelligent solutions that matter"/></td>
+<td width="34%"><img src="./assets/side.svg?v=3" width="100%" alt="Always learning, craft matters"/></td>
 </tr>
 </table>
 
-<img src="./assets/stack.svg" width="100%" alt="Tech stack"/>
+<img src="./assets/stack.svg?v=3" width="100%" alt="Tech stack"/>
 
 <br/>
 
