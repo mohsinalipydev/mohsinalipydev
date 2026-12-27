@@ -1,22 +1,22 @@
 <div align="center">
 
-<img src="./assets/hero.svg?v=6" width="100%" alt="Mohsin Ali — Python, AI/ML, Data"/>
+<img src="./assets/hero.svg?v=7" width="100%" alt="Mohsin Ali — Python, AI/ML, Data"/>
 
 <table>
 <tr>
-<td width="66%"><img src="./assets/about.svg?v=6" width="100%" alt="Building intelligent solutions that matter"/></td>
-<td width="34%"><img src="./assets/side.svg?v=6" width="100%" alt="Always learning, craft matters"/></td>
+<td width="66%"><img src="./assets/about.svg?v=7" width="100%" alt="Building intelligent solutions that matter"/></td>
+<td width="34%"><img src="./assets/side.svg?v=7" width="100%" alt="Always learning, craft matters"/></td>
 </tr>
 </table>
 
-<img src="./assets/stack.svg?v=6" width="100%" alt="Tech stack"/>
+<img src="./assets/stack.svg?v=7" width="100%" alt="Tech stack"/>
 
 <br/>
 
 <a href="https://github.com/mohsinalipydev"><img src="https://img.shields.io/badge/GitHub-0B0F19?style=for-the-badge&logo=github&logoColor=white" /></a>
 <a href="https://linkedin.com/in/mohsinaliml"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:mohsinali.pydev@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<img src="https://komarev.com/ghpvc/?username=mohsinalipydev&style=for-the-badge&color=164E63&label=PROFILE+VIEWS" />
+<img src="https://komarev.com/ghpvc/?username=mohsinalipydev&style=for-the-badge&color=111827&label=PROFILE+VIEWS" />
 
 </div>
 
@@ -89,16 +89,16 @@ Machine learning web app estimating house prices from property features. `Scikit
 
 <div align="center">
 
-<img height="175" src="https://github-stats-alpha.vercel.app/api?username=mohsinalipydev&show_icons=true&theme=tokyonight&hide_border=true&bg_color=020617&title_color=E4E4E7&icon_color=E4E4E7&text_color=C9D1D9&border_radius=12" />
+<img height="175" src="https://github-stats-alpha.vercel.app/api?username=mohsinalipydev&show_icons=true&theme=tokyonight&hide_border=true&bg_color=000000&title_color=E4E4E7&icon_color=E4E4E7&text_color=C9D1D9&border_radius=12" />
 <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mohsinalipydev&theme=tokyonight" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com/?user=mohsinalipydev&theme=tokyonight&hide_border=true&background=020617&ring=E4E4E7&fire=E4E4E7&currStreakLabel=E4E4E7&border_radius=12" />
+<img src="https://streak-stats.demolab.com/?user=mohsinalipydev&theme=tokyonight&hide_border=true&background=000000&ring=E4E4E7&fire=E4E4E7&currStreakLabel=E4E4E7&border_radius=12" />
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mohsinalipydev&bg_color=020617&color=E4E4E7&line=164E63&point=ffffff&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=mohsinalipydev&bg_color=000000&color=E4E4E7&line=111827&point=ffffff&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%"/>
 
 </div>
 
