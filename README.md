@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0B0F19,35:12263A,65:0E4D64,100:14B8A6&height=240&section=header&text=MOHSIN%20ALI&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Python%20Developer%20%7C%20AI%2FML%20Engineer%20%7C%20Data%20Analyst&descAlignY=60&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0F19,35:12263A,65:0E4D64,100:14B8A6&height=230&section=header&text=MOHSIN%20ALI&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Python%20Developer%20%7C%20AI%2FML%20Engineer%20%7C%20Data%20Analyst&descAlignY=60&descSize=18" width="100%"/>
 
-<a href="https://readme-typing-svg.demolab.com"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=700&color=0E7490&center=true&vCenter=true&width=700&lines=I+build+AI-powered+solutions;Computer+Vision+%7C+NLP+%7C+Agentic+AI;FastAPI+Backends+%7C+Data+Dashboards;Open+to+Junior+%2F+Entry-Level+Roles" alt="Typing SVG" /></a>
+<a href="https://readme-typing-svg.demolab.com"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=700&color=0E7490&center=true&vCenter=true&width=720&lines=I+build+AI-powered+solutions;Computer+Vision+%7C+NLP+%7C+Agentic+AI;FastAPI+Backends+%7C+Data+Dashboards;Open+to+Junior+%2F+Entry-Level+Roles" alt="Typing SVG" /></a>
 
 <br/>
 
@@ -138,17 +138,33 @@ Machine learning web app estimating house prices from property features. &nbsp; 
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0F19,50:14B8A6,100:0B0F19&height=3" width="100%"/>
 
+## Currently Working On
+
+- Building **Agentic AI** applications with LangChain, LangGraph and LLM APIs
+- Strengthening **backend development** with FastAPI, SQL and REST API design
+- Exploring **data analytics** dashboards with Power BI and Python
+- Preparing for junior Python / AI-ML roles through projects and continuous learning
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0F19,50:14B8A6,100:0B0F19&height=3" width="100%"/>
+
 ## GitHub Analytics
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=mohsinalipydev&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=14B8A6&icon_color=2DD4BF&text_color=E6EDF3&ring_color=14B8A6&border_radius=12" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohsinalipydev&layout=donut&theme=radical&hide_border=true&bg_color=0D1117&title_color=14B8A6&text_color=E6EDF3&border_radius=12" />
+<img height="175" src="https://github-readme-stats-sigma-five.vercel.app/api?username=mohsinalipydev&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B0F19&title_color=14B8A6&icon_color=14B8A6&text_color=C9D1D9&ring_color=14B8A6&border_radius=12" />
+<img height="175" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=mohsinalipydev&layout=donut&theme=tokyonight&hide_border=true&bg_color=0B0F19&title_color=14B8A6&text_color=C9D1D9&border_radius=12" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com/?user=mohsinalipydev&theme=dark&hide_border=true&background=0D1117&ring=14B8A6&fire=2DD4BF&currStreakLabel=14B8A6&sideLabels=E6EDF3&dates=8B949E&border_radius=12" />
+<img src="https://streak-stats.demolab.com/?user=mohsinalipydev&theme=tokyonight&hide_border=true&background=0B0F19&ring=14B8A6&fire=14B8A6&currStreakLabel=14B8A6&border_radius=12" />
 
+<br/><br/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mohsinalipydev&theme=tokyonight" width="100%"/>
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=mohsinalipydev&bg_color=0B0F19&color=14B8A6&line=0E4D64&point=ffffff&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%"/>
 
 </div>
 
@@ -156,10 +172,11 @@ Machine learning web app estimating house prices from property features. &nbsp; 
 
 <div align="center">
 
-### Let's Build Something Intelligent
+## Connect With Me
 
 <a href="mailto:mohsinali.pydev@gmail.com"><img src="https://img.shields.io/badge/mohsinali.pydev@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <a href="https://linkedin.com/in/mohsinaliml"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://github.com/mohsinalipydev"><img src="https://img.shields.io/badge/Follow_on_GitHub-0B0F19?style=for-the-badge&logo=github&logoColor=white" /></a>
 
 <br/><br/>
 
