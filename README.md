@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0F19,35:12263A,65:0E4D64,100:14B8A6&height=220&section=header&text=MOHSIN%20ALI&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Python%20Developer%20%7C%20AI%2FML%20Engineer%20%7C%20Data%20Analyst&descAlignY=60&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0B0F19,35:12263A,65:0E4D64,100:14B8A6&height=240&section=header&text=MOHSIN%20ALI&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Python%20Developer%20%7C%20AI%2FML%20Engineer%20%7C%20Data%20Analyst&descAlignY=60&descSize=18" width="100%"/>
 
 <a href="https://readme-typing-svg.demolab.com"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=700&color=0E7490&center=true&vCenter=true&width=700&lines=I+build+AI-powered+solutions;Computer+Vision+%7C+NLP+%7C+Agentic+AI;FastAPI+Backends+%7C+Data+Dashboards;Open+to+Junior+%2F+Entry-Level+Roles" alt="Typing SVG" /></a>
 
@@ -19,7 +19,7 @@
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0F19,50:14B8A6,100:0B0F19&height=3" width="100%"/>
 
 ## About Me
 
@@ -31,7 +31,7 @@
 - Internship experience in **Machine Learning** and **Software Engineering**
 - Seeking **junior / entry-level** roles in Python Development, AI/ML, Agentic AI & Data Analytics
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0F19,50:14B8A6,100:0B0F19&height=3" width="100%"/>
 
 ## Tech Stack
 
@@ -70,7 +70,7 @@
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0F19,50:14B8A6,100:0B0F19&height=3" width="100%"/>
 
 ## Featured Projects
 
@@ -126,7 +126,7 @@ Machine learning web app estimating house prices from property features. &nbsp; 
 </tr>
 </table>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0F19,50:14B8A6,100:0B0F19&height=3" width="100%"/>
 
 ## Experience
 
@@ -136,7 +136,7 @@ Machine learning web app estimating house prices from property features. &nbsp; 
 | **Software Engineer Intern** | Agile Tech Studio | Python/FastAPI backend, MySQL design, REST APIs |
 | **Data Management Associate** | BPOXperts / Orange Intellects | Excel, SQL and Python data cleaning and validation |
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0F19,50:14B8A6,100:0B0F19&height=3" width="100%"/>
 
 ## GitHub Analytics
 
@@ -151,11 +151,15 @@ Machine learning web app estimating house prices from property features. &nbsp; 
 
 <br/><br/>
 
+<img src="https://github-profile-trophy.vercel.app/?username=mohsinalipydev&theme=tokyonight&no-frame=true&no-bg=true&column=6&margin-w=8" />
+
+<br/>
+
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=mohsinalipydev&bg_color=0B0F19&color=14B8A6&line=0E4D64&point=ffffff&area=true&hide_border=true" width="100%"/>
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0F19,50:14B8A6,100:0B0F19&height=3" width="100%"/>
 
 <div align="center">
 
