@@ -3,6 +3,6 @@
 <linearGradient id="t" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#052e16"/><stop offset="1" stop-color="#134e4a"/></linearGradient></defs>
 <rect width="390" height="142" rx="22" fill="url(#s)"/><rect y="158" width="390" height="142" rx="22" fill="url(#t)"/>
 <circle cx="195" cy="52" r="24" fill="none" stroke="#f43f5e" stroke-width="7"/><circle cx="195" cy="52" r="7" fill="#fff"/>
-<text x="195" y="112" text-anchor="middle" font-family="Annotation Mono,Consolas,monospace" font-size="16" letter-spacing="5" fill="#e0e7ff">ALWAYS LEARNING</text>
+<text x="195" y="112" text-anchor="middle" font-family="Annotation Mono,Consolas,monospace" font-size="16" letter-spacing="5" fill="#E0F2FE">ALWAYS LEARNING</text>
 <polygon points="195,190 205,216 232,216 210,232 218,258 195,242 172,258 180,232 158,216 185,216" fill="#fbbf24"/>
-<text x="195" y="282" text-anchor="middle" font-family="Annotation Mono,Consolas,monospace" font-size="16" letter-spacing="5" fill="#ccfbf1">CRAFT MATTERS</text></svg>
+<text x="195" y="282" text-anchor="middle" font-family="Annotation Mono,Consolas,monospace" font-size="16" letter-spacing="5" fill="#E0F2FE">CRAFT MATTERS</text></svg>
