@@ -43,28 +43,28 @@
 
 **Languages & Backend**
 
-![Python](https://img.shields.io/badge/Python-0E4D64?style=plastic&labelColor=0B0F19&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-0E4D64?style=plastic&labelColor=0B0F19&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-0E4D64?style=plastic&labelColor=0B0F19&logo=flask&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-0E4D64?style=plastic&labelColor=0B0F19)
-![MySQL](https://img.shields.io/badge/MySQL-0E4D64?style=plastic&labelColor=0B0F19&logo=mysql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-0E4D64?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-0E4D64?style=for-the-badge&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-0E4D64?style=for-the-badge&logo=flask&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-0E4D64?style=for-the-badge)
+![MySQL](https://img.shields.io/badge/MySQL-0E4D64?style=for-the-badge&logo=mysql&logoColor=white)
 
 **AI / Machine Learning**
 
-![TensorFlow](https://img.shields.io/badge/TensorFlow-0E4D64?style=plastic&labelColor=0B0F19&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-0E4D64?style=plastic&labelColor=0B0F19&logo=pytorch&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-0E4D64?style=plastic&labelColor=0B0F19&logo=scikitlearn&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-0E4D64?style=plastic&labelColor=0B0F19&logo=opencv&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-0E4D64?style=plastic&labelColor=0B0F19&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-0E4D64?style=plastic&labelColor=0B0F19)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-0E4D64?style=for-the-badge&logo=tensorflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-0E4D64?style=for-the-badge&logo=pytorch&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-0E4D64?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-0E4D64?style=for-the-badge&logo=opencv&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-0E4D64?style=for-the-badge&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-0E4D64?style=for-the-badge)
 
 **Data & Tools**
 
-![Pandas](https://img.shields.io/badge/Pandas-0E4D64?style=plastic&labelColor=0B0F19&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-0E4D64?style=plastic&labelColor=0B0F19&logo=numpy&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-0E4D64?style=plastic&labelColor=0B0F19&logo=powerbi&logoColor=black)
-![Excel](https://img.shields.io/badge/Excel-0E4D64?style=plastic&labelColor=0B0F19&logo=microsoftexcel&logoColor=white)
-![Git](https://img.shields.io/badge/Git-0E4D64?style=plastic&labelColor=0B0F19&logo=git&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-0E4D64?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-0E4D64?style=for-the-badge&logo=numpy&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-0E4D64?style=for-the-badge&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-0E4D64?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Git](https://img.shields.io/badge/Git-0E4D64?style=for-the-badge&logo=git&logoColor=white)
 
 *LLM APIs — OpenAI, Claude, Gemini &nbsp;|&nbsp; Agentic AI, Multi-Agent Systems, RAG*
 
