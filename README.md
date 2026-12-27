@@ -20,7 +20,7 @@
 
 </div>
 
-<p align="center"><img src="https://readmes.pages.dev/text/about-me/color-6D28D9/size-34" alt="About Me"></p>
+<p align="left"><img src="https://readmes.pages.dev/text/about-me/color-6D28D9/size-34" alt="About Me"></p>
 
 > Software Engineering graduate building **production-minded AI applications** — from deep learning models to clean, scalable backends and insightful data dashboards.
 
@@ -30,7 +30,7 @@
 - Internship experience in **Machine Learning** and **Software Engineering**
 - Seeking **junior / entry-level** roles in Python Development, AI/ML, Agentic AI & Data Analytics — Lahore, Islamabad, Rawalpindi or remote Pakistan
 
-<p align="center"><img src="https://readmes.pages.dev/text/featured/color-6D28D9/size-34" alt="Featured Projects"></p>
+<p align="left"><img src="https://readmes.pages.dev/text/featured/color-6D28D9/size-34" alt="Featured Projects"></p>
 
 <table>
 <tr>
@@ -75,7 +75,7 @@ Machine learning web app estimating house prices from property features. `Scikit
 </tr>
 </table>
 
-<p align="center"><img src="https://readmes.pages.dev/text/experience/color-6D28D9/size-34" alt="Experience"></p>
+<p align="left"><img src="https://readmes.pages.dev/text/experience/color-6D28D9/size-34" alt="Experience"></p>
 
 | Role | Company | Focus |
 |---|---|---|
@@ -83,7 +83,7 @@ Machine learning web app estimating house prices from property features. `Scikit
 | **Software Engineer Intern** | Agile Tech Studio | Python/FastAPI backend, MySQL design, REST APIs |
 | **Data Management Associate** | BPOXperts / Orange Intellects | Excel, SQL and Python data cleaning and validation |
 
-<p align="center"><img src="https://readmes.pages.dev/text/stats/color-6D28D9/size-34" alt="GitHub Analytics"></p>
+<p align="left"><img src="https://readmes.pages.dev/text/stats/color-6D28D9/size-34" alt="GitHub Analytics"></p>
 
 <div align="center">
 
@@ -100,7 +100,7 @@ Machine learning web app estimating house prices from property features. `Scikit
 
 </div>
 
-<p align="center"><img src="https://readmes.pages.dev/text/get-in-touch/color-6D28D9/size-34" alt="Connect With Me"></p>
+<p align="left"><img src="https://readmes.pages.dev/text/get-in-touch/color-6D28D9/size-34" alt="Connect With Me"></p>
 
 <div align="center">
 
