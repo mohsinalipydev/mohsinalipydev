@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="780" height="300" viewBox="0 0 780 300"><style>@font-face{font-family:'Annotation Mono';src:url('https://cdn.jsdelivr.net/gh/qwerasd205/AnnotationMono@main/AnnotationMono-Regular.woff2') format('woff2')} text{font-family:'Annotation Mono',Consolas,monospace}</style>
-<defs><linearGradient id="a" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#082F49"/><stop offset=".55" stop-color="#0E7490"/><stop offset="1" stop-color="#020617"/></linearGradient></defs>
+<defs><linearGradient id="a" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#030712"/><stop offset=".55" stop-color="#1F2937"/><stop offset="1" stop-color="#000000"/></linearGradient></defs>
 <rect width="780" height="300" rx="24" fill="url(#a)"/>
 <path d="M0 210 L120 150 L240 190 L360 110 L480 160 L600 90 L780 150 L780 300 L0 300 Z" fill="#000" opacity=".28"/>
 <text x="48" y="70" font-family="Annotation Mono,Consolas,monospace" font-size="15" letter-spacing="6" fill="#FAFAFA">ABOUT</text>
