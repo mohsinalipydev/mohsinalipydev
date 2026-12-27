@@ -2,7 +2,7 @@
 <defs><linearGradient id="a" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2A0A4A"/><stop offset=".55" stop-color="#7B2CBF"/><stop offset="1" stop-color="#12082E"/></linearGradient></defs>
 <rect width="780" height="300" rx="24" fill="url(#a)"/>
 <path d="M0 210 L120 150 L240 190 L360 110 L480 160 L600 90 L780 150 L780 300 L0 300 Z" fill="#000" opacity=".28"/>
-<text x="48" y="70" font-family="Segoe UI,Arial" font-size="15" letter-spacing="6" fill="#e9d5ff">ABOUT</text>
+<text x="48" y="70" font-family="Segoe UI,Arial" font-size="15" letter-spacing="6" fill="#d4d4d8">ABOUT</text>
 <text x="48" y="130" font-family="Segoe UI,Arial" font-size="42" font-weight="700" fill="#fff">Building intelligent</text>
 <text x="48" y="182" font-family="Segoe UI,Arial" font-size="42" font-weight="700" fill="#fff">solutions that matter.</text>
-<text x="48" y="238" font-family="Consolas,monospace" font-size="18" fill="#ddd6fe">&gt; open to junior AI / Python roles_</text><circle cx="700" cy="60" r="5" fill="#fff"><animate attributeName="opacity" values="0;1;0" dur="2s" repeatCount="indefinite"/></circle><circle cx="650" cy="100" r="4" fill="#e9d5ff"><animate attributeName="opacity" values="1;0;1" dur="2.6s" repeatCount="indefinite"/></circle><circle cx="730" cy="130" r="3" fill="#fff"><animate attributeName="opacity" values="0;1;0" dur="1.8s" repeatCount="indefinite"/></circle></svg>
+<text x="48" y="238" font-family="Consolas,monospace" font-size="18" fill="#a1a1aa">&gt; open to junior AI / Python roles_</text><circle cx="700" cy="60" r="5" fill="#fff"><animate attributeName="opacity" values="0;1;0" dur="2s" repeatCount="indefinite"/></circle><circle cx="650" cy="100" r="4" fill="#d4d4d8"><animate attributeName="opacity" values="1;0;1" dur="2.6s" repeatCount="indefinite"/></circle><circle cx="730" cy="130" r="3" fill="#fff"><animate attributeName="opacity" values="0;1;0" dur="1.8s" repeatCount="indefinite"/></circle></svg>
