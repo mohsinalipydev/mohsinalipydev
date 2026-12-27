@@ -20,8 +20,6 @@
 
 </div>
 
-<p align="center"><img src="https://readmes.pages.dev/text/say/Hi%2C%20I%27m%20Mohsin%20Ali/typing/size-40/color-A78BFA" alt="Hi, I am Mohsin Ali"></p>
-
 <p align="center"><img src="https://readmes.pages.dev/text/about-me/underline/color-A78BFA/size-34" alt="About Me"></p>
 
 > Software Engineering graduate building **production-minded AI applications** — from deep learning models to clean, scalable backends and insightful data dashboards.
