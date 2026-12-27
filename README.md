@@ -151,8 +151,8 @@ Machine learning web app estimating house prices from property features. &nbsp; 
 
 <div align="center">
 
-<img height="175" src="https://github-readme-stats-sigma-five.vercel.app/api?username=mohsinalipydev&show_icons=true&theme=tokyonight&hide_border=true&bg_color=020208&title_color=5A189A&icon_color=5A189A&text_color=C9D1D9&ring_color=5A189A&border_radius=12" />
-<img height="175" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=mohsinalipydev&layout=donut&theme=tokyonight&hide_border=true&bg_color=020208&title_color=5A189A&text_color=C9D1D9&border_radius=12" />
+<img height="175" src="https://github-stats-alpha.vercel.app/api?username=mohsinalipydev&show_icons=true&theme=tokyonight&hide_border=true&bg_color=020208&title_color=5A189A&icon_color=5A189A&text_color=C9D1D9&ring_color=5A189A&border_radius=12" />
+<img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mohsinalipydev&theme=tokyonight" />
 
 <br/>
 
