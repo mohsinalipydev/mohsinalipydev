@@ -142,12 +142,12 @@ Machine learning web app estimating house prices from property features. &nbsp; 
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=mohsinalipydev&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B0F19&title_color=14B8A6&icon_color=14B8A6&text_color=C9D1D9&ring_color=14B8A6" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohsinalipydev&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B0F19&title_color=14B8A6&text_color=C9D1D9" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=mohsinalipydev&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=14B8A6&icon_color=2DD4BF&text_color=E6EDF3&ring_color=14B8A6&border_radius=12" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohsinalipydev&layout=donut&theme=radical&hide_border=true&bg_color=0D1117&title_color=14B8A6&text_color=E6EDF3&border_radius=12" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com/?user=mohsinalipydev&theme=tokyonight&hide_border=true&background=0B0F19&ring=14B8A6&fire=14B8A6&currStreakLabel=14B8A6" />
+<img src="https://streak-stats.demolab.com/?user=mohsinalipydev&theme=dark&hide_border=true&background=0D1117&ring=14B8A6&fire=2DD4BF&currStreakLabel=14B8A6&sideLabels=E6EDF3&dates=8B949E&border_radius=12" />
 
 
 </div>
