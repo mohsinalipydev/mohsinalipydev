@@ -16,13 +16,13 @@
 <a href="https://github.com/mohsinalipydev"><img src="https://img.shields.io/badge/GitHub-0B0F19?style=for-the-badge&logo=github&logoColor=white" /></a>
 <a href="https://linkedin.com/in/mohsinaliml"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:mohsinali.pydev@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<img src="https://komarev.com/ghpvc/?username=mohsinalipydev&style=for-the-badge&color=134E4A&label=PROFILE+VIEWS" />
+<img src="https://komarev.com/ghpvc/?username=mohsinalipydev&style=for-the-badge&color=3A0CA3&label=PROFILE+VIEWS" />
 
 </div>
 
-<p align="center"><img src="https://readmes.pages.dev/text/say/Hi%2C%20I%27m%20Mohsin%20Ali/typing/size-40/color-14B8A6" alt="Hi, I am Mohsin Ali"></p>
+<p align="center"><img src="https://readmes.pages.dev/text/say/Hi%2C%20I%27m%20Mohsin%20Ali/typing/size-40/color-7B2CBF" alt="Hi, I am Mohsin Ali"></p>
 
-<p align="center"><img src="https://readmes.pages.dev/text/about-me/wave/color-14B8A6/size-34" alt="About Me"></p>
+<p align="center"><img src="https://readmes.pages.dev/text/about-me/wave/color-7B2CBF/size-34" alt="About Me"></p>
 
 > Software Engineering graduate building **production-minded AI applications** — from deep learning models to clean, scalable backends and insightful data dashboards.
 
@@ -32,7 +32,7 @@
 - Internship experience in **Machine Learning** and **Software Engineering**
 - Seeking **junior / entry-level** roles in Python Development, AI/ML, Agentic AI & Data Analytics — Lahore, Islamabad, Rawalpindi or remote Pakistan
 
-<p align="center"><img src="https://readmes.pages.dev/text/featured/underline/sparkles/color-14B8A6/size-34" alt="Featured Projects"></p>
+<p align="center"><img src="https://readmes.pages.dev/text/featured/underline/sparkles/color-7B2CBF/size-34" alt="Featured Projects"></p>
 
 <table>
 <tr>
@@ -77,7 +77,7 @@ Machine learning web app estimating house prices from property features. `Scikit
 </tr>
 </table>
 
-<p align="center"><img src="https://readmes.pages.dev/text/experience/glow/color-14B8A6/size-34" alt="Experience"></p>
+<p align="center"><img src="https://readmes.pages.dev/text/experience/glow/color-7B2CBF/size-34" alt="Experience"></p>
 
 | Role | Company | Focus |
 |---|---|---|
@@ -85,24 +85,24 @@ Machine learning web app estimating house prices from property features. `Scikit
 | **Software Engineer Intern** | Agile Tech Studio | Python/FastAPI backend, MySQL design, REST APIs |
 | **Data Management Associate** | BPOXperts / Orange Intellects | Excel, SQL and Python data cleaning and validation |
 
-<p align="center"><img src="https://readmes.pages.dev/text/stats/underline/color-14B8A6/size-34" alt="GitHub Analytics"></p>
+<p align="center"><img src="https://readmes.pages.dev/text/stats/underline/color-7B2CBF/size-34" alt="GitHub Analytics"></p>
 
 <div align="center">
 
-<img height="175" src="https://github-stats-alpha.vercel.app/api?username=mohsinalipydev&show_icons=true&theme=tokyonight&hide_border=true&bg_color=04120E&title_color=14B8A6&icon_color=14B8A6&text_color=C9D1D9&border_radius=12" />
+<img height="175" src="https://github-stats-alpha.vercel.app/api?username=mohsinalipydev&show_icons=true&theme=tokyonight&hide_border=true&bg_color=070714&title_color=9D4EDD&icon_color=9D4EDD&text_color=C9D1D9&border_radius=12" />
 <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mohsinalipydev&theme=tokyonight" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com/?user=mohsinalipydev&theme=tokyonight&hide_border=true&background=04120E&ring=14B8A6&fire=14B8A6&currStreakLabel=14B8A6&border_radius=12" />
+<img src="https://streak-stats.demolab.com/?user=mohsinalipydev&theme=tokyonight&hide_border=true&background=070714&ring=9D4EDD&fire=9D4EDD&currStreakLabel=9D4EDD&border_radius=12" />
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mohsinalipydev&bg_color=04120E&color=14B8A6&line=134E4A&point=ffffff&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=mohsinalipydev&bg_color=070714&color=9D4EDD&line=3A0CA3&point=ffffff&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%"/>
 
 </div>
 
-<p align="center"><img src="https://readmes.pages.dev/text/get-in-touch/wave/color-14B8A6/size-34" alt="Connect With Me"></p>
+<p align="center"><img src="https://readmes.pages.dev/text/get-in-touch/wave/color-7B2CBF/size-34" alt="Connect With Me"></p>
 
 <div align="center">
 
