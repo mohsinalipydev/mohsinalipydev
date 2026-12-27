@@ -1,25 +1,25 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0221,35:2A0A4A,65:7B2CBF,100:FF2E97&height=230&section=header&text=MOHSIN%20ALI&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Python%20Developer%20%7C%20AI%2FML%20Engineer%20%7C%20Data%20Analyst&descAlignY=60&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0A2E,35:1B1B6B,65:4361EE,100:9D4EDD&height=230&section=header&text=MOHSIN%20ALI&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Python%20Developer%20%7C%20AI%2FML%20Engineer%20%7C%20Data%20Analyst&descAlignY=60&descSize=18" width="100%"/>
 
-<a href="https://readme-typing-svg.demolab.com"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=700&color=FF2E97&center=true&vCenter=true&width=720&lines=I+build+AI-powered+solutions;Computer+Vision+%7C+NLP+%7C+Agentic+AI;FastAPI+Backends+%7C+Data+Dashboards;Open+to+Junior+%2F+Entry-Level+Roles" alt="Typing SVG" /></a>
+<a href="https://readme-typing-svg.demolab.com"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=700&color=9D4EDD&center=true&vCenter=true&width=720&lines=I+build+AI-powered+solutions;Computer+Vision+%7C+NLP+%7C+Agentic+AI;FastAPI+Backends+%7C+Data+Dashboards;Open+to+Junior+%2F+Entry-Level+Roles" alt="Typing SVG" /></a>
 
 <br/>
 
 <a href="https://linkedin.com/in/mohsinaliml"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:mohsinali.pydev@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://github.com/mohsinalipydev"><img src="https://img.shields.io/badge/GitHub-0D0221?style=for-the-badge&logo=github&logoColor=white" /></a>
-<img src="https://komarev.com/ghpvc/?username=mohsinalipydev&style=for-the-badge&color=7B2CBF&label=PROFILE+VIEWS" />
+<a href="https://github.com/mohsinalipydev"><img src="https://img.shields.io/badge/GitHub-0A0A2E?style=for-the-badge&logo=github&logoColor=white" /></a>
+<img src="https://komarev.com/ghpvc/?username=mohsinalipydev&style=for-the-badge&color=4361EE&label=PROFILE+VIEWS" />
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/Lahore_%C2%B7_Islamabad_%C2%B7_Rawalpindi-2A0A4A?style=flat-square" />
-<img src="https://img.shields.io/badge/Remote_(Pakistan)-7B2CBF?style=flat-square" />
-<img src="https://img.shields.io/badge/Open_to_Work-FF2E97?style=flat-square" />
+<img src="https://img.shields.io/badge/Lahore_%C2%B7_Islamabad_%C2%B7_Rawalpindi-1B1B6B?style=flat-square" />
+<img src="https://img.shields.io/badge/Remote_(Pakistan)-4361EE?style=flat-square" />
+<img src="https://img.shields.io/badge/Open_to_Work-9D4EDD?style=flat-square" />
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D0221,50:FF2E97,100:0D0221&height=3" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0A2E,50:9D4EDD,100:0A0A2E&height=3" width="100%"/>
 
 ## About Me
 
@@ -31,7 +31,7 @@
 - Internship experience in **Machine Learning** and **Software Engineering**
 - Seeking **junior / entry-level** roles in Python Development, AI/ML, Agentic AI & Data Analytics
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D0221,50:FF2E97,100:0D0221&height=3" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0A2E,50:9D4EDD,100:0A0A2E&height=3" width="100%"/>
 
 ## Tech Stack
 
@@ -45,8 +45,8 @@
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-0D0221?style=for-the-badge&logo=flask&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-7B2CBF?style=for-the-badge)
+![Flask](https://img.shields.io/badge/Flask-0A0A2E?style=for-the-badge&logo=flask&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-4361EE?style=for-the-badge)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 **AI / Machine Learning**
@@ -55,8 +55,8 @@
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-2A0A4A?style=for-the-badge&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-FF2E97?style=for-the-badge)
+![LangChain](https://img.shields.io/badge/LangChain-1B1B6B?style=for-the-badge&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-9D4EDD?style=for-the-badge)
 
 **Data & Tools**
 
@@ -70,7 +70,7 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D0221,50:FF2E97,100:0D0221&height=3" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0A2E,50:9D4EDD,100:0A0A2E&height=3" width="100%"/>
 
 ## Featured Projects
 
@@ -126,7 +126,7 @@ Machine learning web app estimating house prices from property features. &nbsp; 
 </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D0221,50:FF2E97,100:0D0221&height=3" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0A2E,50:9D4EDD,100:0A0A2E&height=3" width="100%"/>
 
 ## Experience
 
@@ -136,7 +136,7 @@ Machine learning web app estimating house prices from property features. &nbsp; 
 | **Software Engineer Intern** | Agile Tech Studio | Python/FastAPI backend, MySQL design, REST APIs |
 | **Data Management Associate** | BPOXperts / Orange Intellects | Excel, SQL and Python data cleaning and validation |
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D0221,50:FF2E97,100:0D0221&height=3" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0A2E,50:9D4EDD,100:0A0A2E&height=3" width="100%"/>
 
 ## Currently Working On
 
@@ -145,30 +145,30 @@ Machine learning web app estimating house prices from property features. &nbsp; 
 - Exploring **data analytics** dashboards with Power BI and Python
 - Preparing for junior Python / AI-ML roles through projects and continuous learning
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D0221,50:FF2E97,100:0D0221&height=3" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0A2E,50:9D4EDD,100:0A0A2E&height=3" width="100%"/>
 
 ## GitHub Analytics
 
 <div align="center">
 
-<img height="175" src="https://github-readme-stats-sigma-five.vercel.app/api?username=mohsinalipydev&show_icons=true&theme=radical&hide_border=true&bg_color=0D0221&title_color=FF2E97&icon_color=FF2E97&text_color=C9D1D9&ring_color=FF2E97&border_radius=12" />
-<img height="175" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=mohsinalipydev&layout=donut&theme=radical&hide_border=true&bg_color=0D0221&title_color=FF2E97&text_color=C9D1D9&border_radius=12" />
+<img height="175" src="https://github-readme-stats-sigma-five.vercel.app/api?username=mohsinalipydev&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0A0A2E&title_color=9D4EDD&icon_color=9D4EDD&text_color=C9D1D9&ring_color=9D4EDD&border_radius=12" />
+<img height="175" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=mohsinalipydev&layout=donut&theme=tokyonight&hide_border=true&bg_color=0A0A2E&title_color=9D4EDD&text_color=C9D1D9&border_radius=12" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com/?user=mohsinalipydev&theme=radical&hide_border=true&background=0D0221&ring=FF2E97&fire=FF2E97&currStreakLabel=FF2E97&border_radius=12" />
+<img src="https://streak-stats.demolab.com/?user=mohsinalipydev&theme=tokyonight&hide_border=true&background=0A0A2E&ring=9D4EDD&fire=9D4EDD&currStreakLabel=9D4EDD&border_radius=12" />
 
 <br/><br/>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mohsinalipydev&theme=radical" width="100%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mohsinalipydev&theme=tokyonight" width="100%"/>
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mohsinalipydev&bg_color=0D0221&color=00F5D4&line=FF2E97&point=ffffff&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=mohsinalipydev&bg_color=0A0A2E&color=4CC9F0&line=9D4EDD&point=ffffff&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%"/>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D0221,50:FF2E97,100:0D0221&height=3" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0A2E,50:9D4EDD,100:0A0A2E&height=3" width="100%"/>
 
 <div align="center">
 
@@ -176,12 +176,12 @@ Machine learning web app estimating house prices from property features. &nbsp; 
 
 <a href="mailto:mohsinali.pydev@gmail.com"><img src="https://img.shields.io/badge/mohsinali.pydev@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <a href="https://linkedin.com/in/mohsinaliml"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://github.com/mohsinalipydev"><img src="https://img.shields.io/badge/Follow_on_GitHub-0D0221?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://github.com/mohsinalipydev"><img src="https://img.shields.io/badge/Follow_on_GitHub-0A0A2E?style=for-the-badge&logo=github&logoColor=white" /></a>
 
 <br/><br/>
 
 *Always learning, always building.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF2E97,35:7B2CBF,65:2A0A4A,100:0D0221&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:9D4EDD,35:4361EE,65:1B1B6B,100:0A0A2E&height=120&section=footer" width="100%"/>
 
 </div>
