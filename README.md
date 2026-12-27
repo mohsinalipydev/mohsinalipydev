@@ -2,6 +2,8 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020208,35:0A0518,65:1A1A5E,100:5A189A&height=230&section=header&text=MOHSIN%20ALI&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Python%20Developer%20%7C%20AI%2FML%20Engineer%20%7C%20Data%20Analyst&descAlignY=60&descSize=18" width="100%"/>
 
+<p align="center"><img src="https://readmes.pages.dev/text/say/Hi%2C%20I%27m%20Mohsin%20Ali/typing/size-44/color-7B2CBF" alt="Hi, I am Mohsin Ali"></p>
+
 <a href="https://readme-typing-svg.demolab.com"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=700&color=5A189A&center=true&vCenter=true&width=720&lines=I+build+AI-powered+solutions;Computer+Vision+%7C+NLP+%7C+Agentic+AI;FastAPI+Backends+%7C+Data+Dashboards;Open+to+Junior+%2F+Entry-Level+Roles" alt="Typing SVG" /></a>
 
 <br/>
@@ -54,7 +56,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:020208,50:5A189A,100:020208&height=3" width="100%"/>
 
-## About Me
+<p align="center"><img src="https://readmes.pages.dev/text/about-me/wave/gradient/size-36" alt="About Me"></p>
 
 > Software Engineering graduate building **production-minded AI applications** — from deep learning models to clean, scalable backends and insightful data dashboards.
 
@@ -66,7 +68,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:020208,50:5A189A,100:020208&height=3" width="100%"/>
 
-## Tech Stack
+<p align="center"><img src="https://readmes.pages.dev/text/tech-stack/underline/color-7B2CBF/size-36" alt="Tech Stack"></p>
 
 <div align="center">
 
@@ -105,7 +107,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:020208,50:5A189A,100:020208&height=3" width="100%"/>
 
-## Featured Projects
+<p align="center"><img src="https://readmes.pages.dev/text/featured/underline/sparkles/color-7B2CBF/size-36" alt="Featured Projects"></p>
 
 <table>
 <tr>
@@ -161,7 +163,7 @@ Machine learning web app estimating house prices from property features. &nbsp; 
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:020208,50:5A189A,100:020208&height=3" width="100%"/>
 
-## Experience
+<p align="center"><img src="https://readmes.pages.dev/text/experience/glow/color-7B2CBF/size-36" alt="Experience"></p>
 
 | Role | Company | Focus |
 |---|---|---|
@@ -171,7 +173,7 @@ Machine learning web app estimating house prices from property features. &nbsp; 
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:020208,50:5A189A,100:020208&height=3" width="100%"/>
 
-## Currently Working On
+<p align="center"><img src="https://readmes.pages.dev/text/working-on/fade/color-7B2CBF/size-36" alt="Currently Working On"></p>
 
 - Building **Agentic AI** applications with LangChain, LangGraph and LLM APIs
 - Strengthening **backend development** with FastAPI, SQL and REST API design
@@ -180,7 +182,7 @@ Machine learning web app estimating house prices from property features. &nbsp; 
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:020208,50:5A189A,100:020208&height=3" width="100%"/>
 
-## GitHub Analytics
+<p align="center"><img src="https://readmes.pages.dev/text/stats/underline/color-7B2CBF/size-36" alt="GitHub Analytics"></p>
 
 <div align="center">
 
@@ -205,7 +207,7 @@ Machine learning web app estimating house prices from property features. &nbsp; 
 
 <div align="center">
 
-## Connect With Me
+<p align="center"><img src="https://readmes.pages.dev/text/get-in-touch/wave/gradient/size-36" alt="Connect With Me"></p>
 
 <a href="mailto:mohsinali.pydev@gmail.com"><img src="https://img.shields.io/badge/mohsinali.pydev@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <a href="https://linkedin.com/in/mohsinaliml"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
