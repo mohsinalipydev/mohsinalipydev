@@ -19,6 +19,31 @@
 
 </div>
 
+```text
+mohsin@github ------------------------------------------
+OS: ...................... Pakistan (Lahore / Islamabad / Rawalpindi)
+Role: .................... Python Developer | AI/ML Engineer
+Education: ............... B.S. Software Engineering, Iqra University (2025)
+Focus: ................... Computer Vision, NLP, Agentic AI, Data Analytics
+IDE: ..................... VS Code
+
+Languages.Programming: ... Python, SQL, JavaScript
+Languages.Real: .......... English (Fluent), Urdu
+Frameworks: .............. FastAPI, Flask, TensorFlow, PyTorch, LangChain
+Data.Tools: .............. Pandas, NumPy, Power BI, Excel, MySQL
+
+Experience.ML: ........... Machine Learning Intern @ Evolvian Softwares
+Experience.Software: ..... Software Engineer Intern @ Agile Tech Studio
+Experience.Data: ......... Data Management Associate @ BPOXperts
+
+Contact
+Email: ................... mohsinali.pydev@gmail.com
+LinkedIn: ................ linkedin.com/in/mohsinaliml
+GitHub: .................. github.com/mohsinalipydev
+
+Status: .................. Open to junior / entry-level roles
+```
+
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:020208,50:5A189A,100:020208&height=3" width="100%"/>
 
 ## About Me
