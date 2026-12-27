@@ -149,13 +149,6 @@ Machine learning web app estimating house prices from property features. &nbsp; 
 
 <img src="https://streak-stats.demolab.com/?user=mohsinalipydev&theme=tokyonight&hide_border=true&background=0B0F19&ring=14B8A6&fire=14B8A6&currStreakLabel=14B8A6" />
 
-<br/><br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=mohsinalipydev&theme=tokyonight&no-frame=true&no-bg=true&column=6&margin-w=8" />
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mohsinalipydev&bg_color=0B0F19&color=14B8A6&line=0E4D64&point=ffffff&area=true&hide_border=true" width="100%"/>
 
 </div>
 
