@@ -3,8 +3,8 @@
 <radialGradient id="g2" cx="85%" cy="20%"><stop offset="0%" stop-color="#7B2CBF"/><stop offset="100%" stop-color="#050510" stop-opacity="0"/></radialGradient>
 <radialGradient id="g3" cx="60%" cy="90%"><stop offset="0%" stop-color="#3A0CA3"/><stop offset="100%" stop-color="#050510" stop-opacity="0"/></radialGradient></defs>
 <rect width="1200" height="420" rx="28" fill="#070714"/><rect width="1200" height="420" rx="28" fill="url(#g1)"/><rect width="1200" height="420" rx="28" fill="url(#g2)" opacity=".8"/><rect width="1200" height="420" rx="28" fill="url(#g3)" opacity=".7"/>
-<circle cx="600" cy="210" r="150" fill="none" stroke="#ffffff" stroke-opacity=".08"/><circle cx="600" cy="210" r="105" fill="none" stroke="#ffffff" stroke-opacity=".06"/>
-<text x="600" y="205" text-anchor="middle" font-family="Segoe UI,Arial" font-size="76" font-weight="700" fill="#ffffff">Mohsin Ali</text>
+<circle cx="600" cy="210" r="150" fill="none" stroke="#ffffff" stroke-opacity=".12"><animate attributeName="r" values="140;165;140" dur="5s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".05;.18;.05" dur="5s" repeatCount="indefinite"/></circle><circle cx="600" cy="210" r="105" fill="none" stroke="#ffffff" stroke-opacity=".06"/>
+<text x="600" y="205"><animate attributeName="opacity" values="1;.82;1" dur="3.5s" repeatCount="indefinite"/></text><text x="600" y="205" text-anchor="middle" font-family="Segoe UI,Arial" font-size="76" font-weight="700" fill="#ffffff">Mohsin Ali</text>
 <text x="600" y="255" text-anchor="middle" font-family="Segoe UI,Arial" font-size="21" letter-spacing="8" fill="#c4b5fd">PYTHON · AI/ML · DATA</text>
 <g font-family="Segoe UI,Arial" font-size="16" fill="#e5e7eb"><rect x="420" y="300" width="105" height="36" rx="18" fill="#ffffff" fill-opacity=".08"/><text x="472" y="323" text-anchor="middle">AI / ML</text>
 <rect x="540" y="300" width="120" height="36" rx="18" fill="#ffffff" fill-opacity=".08"/><text x="600" y="323" text-anchor="middle">open to work</text>
