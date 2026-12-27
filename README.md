@@ -20,7 +20,7 @@
 
 </div>
 
-<p align="center"><img src="https://readmes.pages.dev/text/about-me/underline/color-A78BFA/size-34" alt="About Me"></p>
+<p align="center"><img src="https://readmes.pages.dev/text/about-me/underline/color-6D28D9/size-34" alt="About Me"></p>
 
 > Software Engineering graduate building **production-minded AI applications** — from deep learning models to clean, scalable backends and insightful data dashboards.
 
@@ -30,7 +30,7 @@
 - Internship experience in **Machine Learning** and **Software Engineering**
 - Seeking **junior / entry-level** roles in Python Development, AI/ML, Agentic AI & Data Analytics — Lahore, Islamabad, Rawalpindi or remote Pakistan
 
-<p align="center"><img src="https://readmes.pages.dev/text/featured/underline/color-A78BFA/size-34" alt="Featured Projects"></p>
+<p align="center"><img src="https://readmes.pages.dev/text/featured/underline/color-6D28D9/size-34" alt="Featured Projects"></p>
 
 <table>
 <tr>
@@ -75,7 +75,7 @@ Machine learning web app estimating house prices from property features. `Scikit
 </tr>
 </table>
 
-<p align="center"><img src="https://readmes.pages.dev/text/experience/underline/color-A78BFA/size-34" alt="Experience"></p>
+<p align="center"><img src="https://readmes.pages.dev/text/experience/underline/color-6D28D9/size-34" alt="Experience"></p>
 
 | Role | Company | Focus |
 |---|---|---|
@@ -83,24 +83,24 @@ Machine learning web app estimating house prices from property features. `Scikit
 | **Software Engineer Intern** | Agile Tech Studio | Python/FastAPI backend, MySQL design, REST APIs |
 | **Data Management Associate** | BPOXperts / Orange Intellects | Excel, SQL and Python data cleaning and validation |
 
-<p align="center"><img src="https://readmes.pages.dev/text/stats/underline/color-A78BFA/size-34" alt="GitHub Analytics"></p>
+<p align="center"><img src="https://readmes.pages.dev/text/stats/underline/color-6D28D9/size-34" alt="GitHub Analytics"></p>
 
 <div align="center">
 
-<img height="175" src="https://github-stats-alpha.vercel.app/api?username=mohsinalipydev&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0A0518&title_color=A78BFA&icon_color=A78BFA&text_color=C9D1D9&border_radius=12" />
+<img height="175" src="https://github-stats-alpha.vercel.app/api?username=mohsinalipydev&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0A0518&title_color=7C3AED&icon_color=7C3AED&text_color=C9D1D9&border_radius=12" />
 <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mohsinalipydev&theme=tokyonight" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com/?user=mohsinalipydev&theme=tokyonight&hide_border=true&background=0A0518&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA&border_radius=12" />
+<img src="https://streak-stats.demolab.com/?user=mohsinalipydev&theme=tokyonight&hide_border=true&background=0A0518&ring=7C3AED&fire=7C3AED&currStreakLabel=7C3AED&border_radius=12" />
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mohsinalipydev&bg_color=0A0518&color=A78BFA&line=2E1065&point=ffffff&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=mohsinalipydev&bg_color=0A0518&color=7C3AED&line=2E1065&point=ffffff&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%"/>
 
 </div>
 
-<p align="center"><img src="https://readmes.pages.dev/text/get-in-touch/underline/color-A78BFA/size-34" alt="Connect With Me"></p>
+<p align="center"><img src="https://readmes.pages.dev/text/get-in-touch/underline/color-6D28D9/size-34" alt="Connect With Me"></p>
 
 <div align="center">
 
