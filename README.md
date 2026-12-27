@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0B0F19,35:12263A,65:0E4D64,100:14B8A6&height=240&section=header&text=MOHSIN%20ALI&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=42&desc=Python%20Developer%20%E2%80%A2%20AI%2FML%20Engineer%20%E2%80%A2%20Data%20Analyst&descAlignY=64&descSize=19&stroke=14B8A6&strokeWidth=2" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0F19,35:12263A,65:0E4D64,100:14B8A6&height=220&section=header&text=MOHSIN%20ALI&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Python%20Developer%20%7C%20AI%2FML%20Engineer%20%7C%20Data%20Analyst&descAlignY=60&descSize=18" width="100%"/>
 
-<a href="https://readme-typing-svg.demolab.com"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=23&duration=2800&pause=700&color=14B8A6&center=true&vCenter=true&width=700&lines=I+build+AI-powered+solutions+%F0%9F%A4%96;Computer+Vision+%7C+NLP+%7C+Agentic+AI;FastAPI+Backends+%7C+Data+Dashboards;Open+to+Junior+%2F+Entry-Level+Roles+%F0%9F%9A%80" alt="Typing SVG" /></a>
+<a href="https://readme-typing-svg.demolab.com"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=700&color=0E7490&center=true&vCenter=true&width=700&lines=I+build+AI-powered+solutions;Computer+Vision+%7C+NLP+%7C+Agentic+AI;FastAPI+Backends+%7C+Data+Dashboards;Open+to+Junior+%2F+Entry-Level+Roles" alt="Typing SVG" /></a>
 
 <br/>
 
@@ -13,31 +13,31 @@
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/📍_Lahore_·_Islamabad_·_Rawalpindi-12263A?style=flat-square" />
-<img src="https://img.shields.io/badge/🌐_Remote_(Pakistan)-0E4D64?style=flat-square" />
-<img src="https://img.shields.io/badge/💼_Open_to_Work-14B8A6?style=flat-square" />
+<img src="https://img.shields.io/badge/Lahore_%C2%B7_Islamabad_%C2%B7_Rawalpindi-12263A?style=flat-square" />
+<img src="https://img.shields.io/badge/Remote_(Pakistan)-0E4D64?style=flat-square" />
+<img src="https://img.shields.io/badge/Open_to_Work-14B8A6?style=flat-square" />
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
 > Software Engineering graduate building **production-minded AI applications** — from deep learning models to clean, scalable backends and insightful data dashboards.
 
-- 🎓 **B.S. Software Engineering** — Iqra University, Islamabad (2025)
-- 🤖 Specialized in **Computer Vision, NLP, Agentic AI & LLM integration**
-- ⚙️ Backend development with **Python & FastAPI**; data analysis with **SQL, Excel & Power BI**
-- 💼 Internship experience in **Machine Learning** and **Software Engineering**
-- 🔭 Seeking **junior / entry-level** roles in Python Development, AI/ML, Agentic AI & Data Analytics
+- **B.S. Software Engineering** — Iqra University, Islamabad (2025)
+- Specialized in **Computer Vision, NLP, Agentic AI & LLM integration**
+- Backend development with **Python & FastAPI**; data analysis with **SQL, Excel & Power BI**
+- Internship experience in **Machine Learning** and **Software Engineering**
+- Seeking **junior / entry-level** roles in Python Development, AI/ML, Agentic AI & Data Analytics
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,fastapi,flask,tensorflow,pytorch,sklearn,opencv,pandas,mysql,git,github,vscode&perline=6&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,fastapi,flask,tensorflow,pytorch,sklearn,opencv,pandas,mysql,git,github,vscode&perline=6" />
 
 <br/><br/>
 
@@ -66,19 +66,19 @@
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-*LLM APIs — OpenAI · Claude · Gemini &nbsp;|&nbsp; Agentic AI · Multi-Agent Systems · RAG*
+*LLM APIs — OpenAI, Claude, Gemini &nbsp;|&nbsp; Agentic AI, Multi-Agent Systems, RAG*
 
 </div>
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🌿 [Cotton Disease Diagnosis](https://github.com/mohsinalipydev/AI-Powered-Cotton-Disease-Diagnosis-System)
+### [Cotton Disease Diagnosis](https://github.com/mohsinalipydev/AI-Powered-Cotton-Disease-Diagnosis-System)
 
 AI-powered cotton leaf disease classifier with a farmer-friendly web interface.
 
@@ -87,9 +87,9 @@ AI-powered cotton leaf disease classifier with a farmer-friendly web interface.
 </td>
 <td width="50%" valign="top">
 
-### 🎯 [Real-Time Object Detection](https://github.com/mohsinalipydev/Real-Time-Object-Detection-Tracking-System-YOLOv8-PyTorch)
+### [Real-Time Object Detection](https://github.com/mohsinalipydev/Real-Time-Object-Detection-Tracking-System-YOLOv8-PyTorch)
 
-Custom object detection & tracking with transfer learning.
+Custom object detection and tracking with transfer learning.
 
 `YOLOv8` `PyTorch` `Flask`
 
@@ -98,7 +98,7 @@ Custom object detection & tracking with transfer learning.
 <tr>
 <td width="50%" valign="top">
 
-### 📰 [Fake News Detection](https://github.com/mohsinalipydev/AI-Powered-Fake-News-Detection-System)
+### [Fake News Detection](https://github.com/mohsinalipydev/AI-Powered-Fake-News-Detection-System)
 
 NLP classifier that flags fake news with confidence scores.
 
@@ -107,9 +107,9 @@ NLP classifier that flags fake news with confidence scores.
 </td>
 <td width="50%" valign="top">
 
-### 🎓 [Student Management System](https://github.com/mohsinalipydev/Enterprise-Student-Management-System-FastAPI-MySQL)
+### [Student Management System](https://github.com/mohsinalipydev/Enterprise-Student-Management-System-FastAPI-MySQL)
 
-Enterprise system — JWT auth, CRUD, search & dashboard analytics.
+Enterprise system with JWT auth, CRUD, search and dashboard analytics.
 
 `FastAPI` `MySQL` `JWT` `REST API`
 
@@ -118,7 +118,7 @@ Enterprise system — JWT auth, CRUD, search & dashboard analytics.
 <tr>
 <td colspan="2" valign="top">
 
-### 🏠 [House Price Prediction](https://github.com/mohsinalipydev/Intelligent-House-Price-Prediction-System-ML)
+### [House Price Prediction](https://github.com/mohsinalipydev/Intelligent-House-Price-Prediction-System-ML)
 
 Machine learning web app estimating house prices from property features. &nbsp; `Scikit-learn` `Regression` `Flask`
 
@@ -128,17 +128,17 @@ Machine learning web app estimating house prices from property features. &nbsp; 
 
 ---
 
-## 💼 Experience
+## Experience
 
-| | Role | Company | Focus |
-|---|---|---|---|
-| 🤖 | **Machine Learning Intern** | Evolvian Softwares | Student performance prediction · data cleaning · feature engineering |
-| 💻 | **Software Engineer Intern** | Agile Tech Studio | Python/FastAPI backend · MySQL design · REST APIs |
-| 📊 | **Data Management Associate** | BPOXperts / Orange Intellects | Excel, SQL & Python data cleaning and validation |
+| Role | Company | Focus |
+|---|---|---|
+| **Machine Learning Intern** | Evolvian Softwares | Student performance prediction, data cleaning, feature engineering |
+| **Software Engineer Intern** | Agile Tech Studio | Python/FastAPI backend, MySQL design, REST APIs |
+| **Data Management Associate** | BPOXperts / Orange Intellects | Excel, SQL and Python data cleaning and validation |
 
 ---
 
-## 📊 GitHub Analytics
+## GitHub Analytics
 
 <div align="center">
 
@@ -159,15 +159,15 @@ Machine learning web app estimating house prices from property features. &nbsp; 
 
 <div align="center">
 
-### 📫 Let's Build Something Intelligent
+### Let's Build Something Intelligent
 
 <a href="mailto:mohsinali.pydev@gmail.com"><img src="https://img.shields.io/badge/mohsinali.pydev@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <a href="https://linkedin.com/in/mohsinaliml"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
 <br/><br/>
 
-*Always learning, always building.* 🚀
+*Always learning, always building.*
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:14B8A6,35:0E4D64,65:12263A,100:0B0F19&height=130&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:14B8A6,35:0E4D64,65:12263A,100:0B0F19&height=120&section=footer" width="100%"/>
 
 </div>
